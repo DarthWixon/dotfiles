@@ -138,8 +138,8 @@ bindsym $mod+Shift+d exec "discord"
 # launch firefox
 bindsym $mod+Shift+f exec "firefox"
 
-# launch spotify
-bindsym $mod+shift+s exec "spotify-launcher --skip-update"
+# launch steam
+bindsym $mod+shift+s exec "steam"
 
 # use maim for screenshots
 bindsym Print exec "maim -s | xclip -selection clipboard -t image/png"

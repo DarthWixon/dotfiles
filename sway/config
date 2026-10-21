@@ -131,8 +131,8 @@ bindsym $mod+Shift+d exec "discord"
 # launch firefox
 bindsym $mod+Shift+f exec "firefox"
 
-# launch spotify
-bindsym $mod+shift+s exec "spotify-launcher --skip-update"
+# launch steam
+bindsym $mod+shift+s exec "steam"
 
 # select a region and copy the screenshot to the clipboard
 bindsym Print exec grim -g "$(slurp)" - | wl-copy

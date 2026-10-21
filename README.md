@@ -19,7 +19,7 @@ These need to exist on the machine; the configs reference them:
 - **oh-my-zsh** at `~/.oh-my-zsh` (`.zshrc` sources it; plugins: `git`, `python`, `ssh-agent`).
 - **Fonts**: `VictorMono Nerd Font Mono` (kitty), `Roboto Condensed`, `Font Awesome 7` (Free/Solid/Brands), `UbuntuMono Nerd Font` (polybar).
 - **Wallpapers**: `~/pictures/wallpapers/wallpaper_big.jpg`, `~/pictures/wallpapers/vertical_wallpaper.jpg`, and `~/pictures/wallpaper.png` (lock screen).
-- **Scripts/apps** launched by i3 keybinds: `~/code/scripts/launchwow.sh`, plus `firefox`, `discord`, `spotify-launcher`.
+- **Scripts/apps** launched by i3 keybinds: `~/code/scripts/launchwow.sh`, plus `firefox`, `discord`, `steam`.
 
 ## Machine-specific
 
