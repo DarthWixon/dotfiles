@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Render every *.tmpl file in the repo, replacing {{name}} with the colour
-# from everforest.ini, e.g. i3/theme.conf.tmpl -> i3/theme.conf.
+# from everforest.ini, e.g. sway/theme.conf.tmpl -> sway/theme.conf.
 set -euo pipefail
 
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

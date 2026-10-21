@@ -11,7 +11,7 @@ exec --no-startup-id ~/code/scripts/steam-desktop-gen.sh
 # Sway doesn't read /etc/X11/xorg.conf.d, so the layout is set here too
 input type:keyboard xkb_layout gb
 
-# Main monitor shows the wallpaper; the vertical one stays black, as under i3lock
+# Main monitor shows the wallpaper; the vertical one stays black
 set $lock swaylock -f -u -e -c 000000 -s fill -i DP-3:$HOME/pictures/wallpapers/wallpaper_big.jpg
 
 # Lock after 10 minutes idle (seconds), before suspend, and on loginctl lock-session

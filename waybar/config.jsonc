@@ -1,4 +1,3 @@
-// Rebuilt from the polybar layout (polybar/config.ini, modules.ini).
 // Colours and fonts live in style.css, rendered from style.css.tmpl.
 {
     "position": "top",
@@ -25,7 +24,6 @@
     "pulseaudio": {
         "format": "[  ]    {volume}%",
         "format-muted": "[  ]  muted",
-        // Polybar toggled mute on left click; keep that
         "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
         "on-click-right": "pavucontrol"
     },
