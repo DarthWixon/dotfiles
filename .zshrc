@@ -32,7 +32,7 @@ alias make-darker="set-brightness 0.6 0.8"
 alias make-light="set-brightness 1 1"
 alias :q="exit"
 alias cf="caffeine"
-alias copy="xclip -selection clipboard"
+alias copy="wl-copy"
 alias sz="source ~/.zshrc"
 alias protontricks='flatpak run com.github.Matoking.protontricks'
 alias protontricks-launch='flatpak run --command=protontricks-launch com.github.Matoking.protontricks'
