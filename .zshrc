@@ -15,14 +15,21 @@ fi
 
 export PATH="$HOME/.npm-global/bin:$PATH"
 
+# xrandr can't dim outputs under sway, so this goes through the wl-gammarelay-rs
+# daemon that sway starts. Arguments: HDMI-A-1 (vertical) then DP-3, 0 to 1.
+set-brightness() {
+  busctl --user set-property rs.wl-gammarelay /outputs/HDMI_A_1 rs.wl.gammarelay Brightness d "$1" &&
+    busctl --user set-property rs.wl-gammarelay /outputs/DP_3 rs.wl.gammarelay Brightness d "$2"
+}
+
 # Aliases
 alias bottles-cli="flatpak run --command=bottles-cli com.usebottles.bottles"
 alias battlenet="bottles-cli run -b WoW -p Battle.net"
 alias udasd="sudo paccache -r && sudo pacman -Syu && sudo shutdown now"
 alias av="source .venv/bin/activate"
-alias make-dark="xrandr --output HDMI-1 --brightness 0.8 --output DP-3 --brightness 0.8"
-alias make-darker="xrandr --output HDMI-1 --brightness 0.6 --output DP-3 --brightness 0.8"
-alias make-light="xrandr --output HDMI-1 --brightness 1 --output DP-3 --brightness 1"
+alias make-dark="set-brightness 0.8 0.8"
+alias make-darker="set-brightness 0.6 0.8"
+alias make-light="set-brightness 1 1"
 alias :q="exit"
 alias cf="caffeine"
 alias copy="xclip -selection clipboard"

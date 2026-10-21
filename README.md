@@ -14,7 +14,7 @@ Renders colour templates (`colors/build.sh`), then symlinks each config into pla
 
 These need to exist on the machine; the configs reference them:
 
-- **Packages (sway)**: `sway`, `xorg-xwayland`, `swaybg`, `swaylock`, `swayidle`, `waybar`, `grim`, `slurp`, `wl-clipboard`, `xdg-desktop-portal-wlr` (screen sharing; needs `pipewire-pulse` and `wireplumber`), `qt5-wayland`, `qt6-wayland`.
+- **Packages (sway)**: `sway`, `xorg-xwayland`, `swaybg`, `swaylock`, `swayidle`, `waybar`, `grim`, `slurp`, `wl-clipboard`, `xdg-desktop-portal-wlr` (screen sharing; needs `pipewire-pulse` and `wireplumber`), `qt5-wayland`, `qt6-wayland`, `wl-gammarelay-rs` (AUR; brightness aliases).
 - **Packages (i3)**: `i3`, `polybar`, `picom`, `kitty`, `starship`, `rofi`, `feh`, `i3lock`, `xss-lock`, `nm-applet`, `dex`, `maim`, `xclip`, `ckb-next`, and PulseAudio/PipeWire (`pactl`).
 - **oh-my-zsh** at `~/.oh-my-zsh` (`.zshrc` sources it; plugins: `git`, `python`, `ssh-agent`).
 - **Fonts**: `VictorMono Nerd Font Mono` (kitty), `Roboto Condensed`, `Font Awesome 7` (Free/Solid/Brands), `UbuntuMono Nerd Font` (polybar).

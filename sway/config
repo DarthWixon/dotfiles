@@ -17,6 +17,9 @@ set $lock swaylock -f -u -e -c 000000 -s fill -i DP-3:$HOME/pictures/wallpapers/
 # Lock after 10 minutes idle (seconds), before suspend, and on loginctl lock-session
 exec swayidle -w timeout 600 '$lock' before-sleep '$lock' lock '$lock'
 
+# Per-output brightness over D-Bus; the make-dark aliases in .zshrc use it
+exec wl-gammarelay-rs
+
 # Use pactl to adjust volume in PulseAudio.
 bindsym XF86AudioRaiseVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ +10%
 bindsym XF86AudioLowerVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ -10%
