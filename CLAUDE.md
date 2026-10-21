@@ -63,6 +63,6 @@ Used instead of i3 because the modesetting Xorg driver tears on the rotated moni
 
 **Modifier: Super (Mod4)**
 - Focus/move: `hjkl`
-- Gap adjustment: `$mod+s`/`$mod+Shift+s` (inner), `$mod+z`/`$mod+Shift+z` (outer)
+- Gaps: fixed at 25 inner / 5 outer. The adjustment bindings are commented out in `sway/config`, and `$mod+Shift+s` now launches Steam
 - Reset gaps: `$mod+Shift+t`
 - Split toggle: `$mod+t`
