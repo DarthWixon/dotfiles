@@ -157,6 +157,8 @@ output HDMI-A-1 mode 1920x1080@60Hz     pos 0 0 transform 90
 # order it finds the outputs and the vertical monitor ends up with 1
 workspace 1 output DP-3
 workspace 2 output HDMI-A-1
+# Battle.net and the WoW addon tools open on 3 (see the $mod+Shift+p binding)
+workspace 3 output DP-3
 
 # desktop backgrounds (sway runs swaybg itself)
 output DP-3     bg ~/pictures/wallpapers/wallpaper_big.jpg fill
@@ -168,3 +170,8 @@ bar {
 
 # start ckb-next
 exec_always ckb-next --background
+
+# WoW gets workspace 1 to itself; Battle.net and the addon tools stay on 3.
+# Fullscreen so it gets the whole output rather than the area beside waybar.
+assign [class="wow.exe"] workspace 1
+for_window [class="wow.exe"] fullscreen enable

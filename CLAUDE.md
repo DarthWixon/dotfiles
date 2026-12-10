@@ -59,6 +59,8 @@ To add a program: write `<file>.tmpl` with `{{name}}` placeholders and add the r
 
 Used instead of i3 because the modesetting Xorg driver tears on the rotated monitor; sway rotates on the GPU (`transform 90`). Outputs are `DP-3` and `HDMI-A-1`. It starts swaybg (wallpaper), waybar (via `bar { swaybar_command waybar }`), swayidle (locks with swaylock after 10 minutes and before sleep), ckb-next and wl-gammarelay-rs (per-output brightness for the `make-dark` aliases in `.zshrc`; `xrandr` can't dim outputs under sway). Waybar has no tray module on purpose, so no app tray icons (Discord, nm-applet, etc.) are shown; nm-applet isn't started since the network module covers wifi. The lock command is `$lock` in `sway/config`.
 
+World of Warcraft runs through Bottles (`~/code/scripts/launchwow.sh`, `$mod+Shift+p`). Sway sets no X11 primary output, so the script runs `xrandr --output DP-3 --primary`; otherwise Wine treats the rotated HDMI-A-1 as the main display and WoW starts at 1080x1920. `wow.exe` is assigned to workspace 1 fullscreen; Battle.net and the addon tools land on workspace 3, which is pinned to DP-3.
+
 ### Key layout conventions
 
 **Modifier: Super (Mod4)**
