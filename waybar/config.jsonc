@@ -4,7 +4,21 @@
     "height": 27,
     "spacing": 16,
     "modules-left": ["sway/window"],
-    "modules-right": ["network", "pulseaudio", "clock", "custom/power"],
+    "modules-right": ["tray", "network", "pulseaudio", "clock", "custom/power"],
+
+    "tray": {
+        // ckb-next marks its icon Passive, which waybar hides by default
+        "show-passive-items": true,
+        // pixels between icons
+        "spacing": 12,
+        // 20% over waybar's default of 16
+        "icon-size": 19,
+        "icons": {
+            // Discord sends a fixed 24px image; the installed theme icon
+            // scales cleanly. The ID ends in a counter, hence the wildcard.
+            "discord_status_icon_*": "discord"
+        }
+    },
 
     "sway/window": {
         "format": "[  ]    {title}",

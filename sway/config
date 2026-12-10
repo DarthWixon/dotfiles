@@ -20,6 +20,11 @@ exec swayidle -w timeout 600 '$lock' before-sleep '$lock' lock '$lock'
 # Per-output brightness over D-Bus; the make-dark aliases in .zshrc use it
 exec wl-gammarelay-rs
 
+# Wine only speaks the XEmbed tray protocol and waybar only shows
+# StatusNotifierItems; this bridges the two. Without it Wine draws its own
+# floating tray window (explorer.exe) for Battle.net's icon.
+exec xembedsniproxy
+
 # Use pactl to adjust volume in PulseAudio.
 bindsym XF86AudioRaiseVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ +10%
 bindsym XF86AudioLowerVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ -10%
