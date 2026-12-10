@@ -176,6 +176,9 @@ bar {
 # start ckb-next
 exec_always ckb-next --background
 
+# Deadlock (Steam app 1422450) fullscreen under Proton; not playing it at the moment
+# for_window [class="steam_app_1422450"] fullscreen enable
+
 # WoW gets workspace 1 to itself; Battle.net and the addon tools stay on 3.
 # Fullscreen so it gets the whole output rather than the area beside waybar.
 assign [class="wow.exe"] workspace 1
