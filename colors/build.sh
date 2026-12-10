@@ -3,7 +3,10 @@
 # from everforest.ini, e.g. sway/theme.conf.tmpl -> sway/theme.conf.
 set -euo pipefail
 
-DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# -P resolves symlinks: run as ~/.config/colors/build.sh the logical root
+# would be ~/.config, where find won't descend into the linked directories
+# and nothing gets rendered.
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 ROOT="$(dirname "$DIR")"
 SRC="$DIR/everforest.ini"
 
